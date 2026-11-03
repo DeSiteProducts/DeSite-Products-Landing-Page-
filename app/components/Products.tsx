@@ -100,7 +100,7 @@ export default function Products({ currency }: { currency: Currency }) {
                     }`}
                   >
                     <span className="whitespace-nowrap font-display text-base font-extrabold leading-tight">
-                      Get Early
+                      Get 
                     </span>
                     <span className="mt-0.5 inline-flex items-center gap-1.5 text-base font-bold opacity-80">
                       Black Friday

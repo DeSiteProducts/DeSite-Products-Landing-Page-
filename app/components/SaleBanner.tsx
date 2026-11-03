@@ -53,7 +53,7 @@ export default function SaleBanner() {
           ))}
         </div>
         <p className="sale-banner-title">
-          {remaining === 0 ? "Black Friday Sale Ended" : "Early Black Friday Sale"}
+          {remaining === 0 ? "Black Friday Sale Ended" : "Black Friday is live now!"}
         </p>
       </div>
     </section>

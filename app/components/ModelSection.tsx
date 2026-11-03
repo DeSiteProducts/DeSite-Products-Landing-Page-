@@ -76,7 +76,7 @@ export default function ModelSection({
                 href="#quote"
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-4 text-base font-bold text-navy transition-all hover:bg-brand-300"
               >
-                Get Early Black Friday
+                Get Black Friday
                 <IconArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
               <a
