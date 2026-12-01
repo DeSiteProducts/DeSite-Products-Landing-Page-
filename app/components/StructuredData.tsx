@@ -4,7 +4,6 @@ import { reviews } from "../data/reviews";
 import { videos } from "../data/videos";
 import { absolute, PHONES, SITE_NAME, SITE_URL } from "../lib/site";
 import { CURRENCIES, type Currency } from "../lib/currency";
-import { salePrice } from "../lib/pricing";
 
 /**
  * JSON-LD for the whole page.
@@ -70,12 +69,11 @@ export default function StructuredData({ currency }: { currency: Currency }) {
         "@type": "Offer",
         url: `${SITE_URL}/#${s.slug}`,
         // The currency here is the one the visitor is actually being shown.
-        price: salePrice(s.prices[currency], s.salePrices?.[currency]),
+        price: s.prices[currency],
         priceCurrency: CURRENCIES[currency].code,
         availability: "https://schema.org/InStock",
         itemCondition: "https://schema.org/NewCondition",
         seller: { "@id": `${SITE_URL}/#organization` },
-        priceValidUntil: "2026-11-30",
       },
       /**
        * Only the reviews where the customer names this machine themselves.

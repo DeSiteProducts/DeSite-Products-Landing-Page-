@@ -89,7 +89,7 @@ export default function Products({ currency }: { currency: Currency }) {
 
                 {/* Precio y acción */}
                 <div className="flex flex-col justify-center gap-5 border-t border-white/10 bg-navy-950/40 p-6 md:col-start-2 lg:col-start-3 lg:border-l lg:border-t-0 lg:p-8">
-                  <MachinePrice originalPrice={p.prices[currency]} currency={currency} offerPrice={p.salePrices?.[currency]} />
+                  <MachinePrice price={p.prices[currency]} currency={currency} />
 
                   <a
                     href="#quote"
@@ -100,10 +100,10 @@ export default function Products({ currency }: { currency: Currency }) {
                     }`}
                   >
                     <span className="whitespace-nowrap font-display text-base font-extrabold leading-tight">
-                      Get 
+                      Request
                     </span>
                     <span className="mt-0.5 inline-flex items-center gap-1.5 text-base font-bold opacity-80">
-                      Black Friday
+                      A Quote
                       <IconArrowRight className="h-4 w-4 transition-transform group-hover/cta:translate-x-1" />
                     </span>
                   </a>

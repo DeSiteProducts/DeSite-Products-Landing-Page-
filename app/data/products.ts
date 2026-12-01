@@ -12,7 +12,6 @@ export type Screener = {
    * decided from the visitor's country — see `app/lib/currency.ts`.
    */
   prices: Record<Currency, number>;
-  salePrices?: Partial<Record<Currency, number>>;
   /** Product photograph on a transparent background. */
   image: string;
   imageAlt: string;
@@ -90,7 +89,6 @@ export const screeners: Screener[] = [
     name: "SLG 56",
     family: "Mini equipment",
     prices: { USD: 4500, CAD: 4700 },
-    salePrices: { USD: 3500 },
     highlights: [
       "Tilting deck adjusts from 45° to 30°",
       "C spring suspension with rubber deck skirts",

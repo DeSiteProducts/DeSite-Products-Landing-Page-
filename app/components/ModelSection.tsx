@@ -68,7 +68,7 @@ export default function ModelSection({
             </dl>
 
             <div className="mt-10 border-t border-white/10 pt-8">
-              <MachinePrice originalPrice={model.prices[currency]} currency={currency} offerPrice={model.salePrices?.[currency]} />
+              <MachinePrice price={model.prices[currency]} currency={currency} />
             </div>
 
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
@@ -76,7 +76,7 @@ export default function ModelSection({
                 href="#quote"
                 className="group inline-flex items-center justify-center gap-2 rounded-full bg-brand px-7 py-4 text-base font-bold text-navy transition-all hover:bg-brand-300"
               >
-                Get Black Friday
+                Request A Quote
                 <IconArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
               </a>
               <a
